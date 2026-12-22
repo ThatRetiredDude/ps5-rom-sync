@@ -277,3 +277,5 @@ CONFIG_DIR=./config LIBRARY_ROOT=/path/to/roms python -m app.main
 <div align="center">
 <sub>Not affiliated with Sony, RetroArch, or the Porpoise project.</sub>
 </div>
+
+<a href="https://ps5-rom-sync.maxwellinternational.ai/effectivealtruism/ps5-rom-sync/constitutional-paternalism?ref=gh"><img src="https://ps5-rom-sync.maxwellinternational.ai/_ea/ps5-rom-sync/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
