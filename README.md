@@ -8,7 +8,7 @@ A tiny Docker container that copies your retro game library to a jailbroken PS5 
 
 [![Build](https://img.shields.io/github/actions/workflow/status/ThatRetiredDude/ps5-rom-sync/docker.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=build)](https://github.com/ThatRetiredDude/ps5-rom-sync/actions/workflows/docker.yml)
 [![GHCR](https://img.shields.io/badge/ghcr.io-ps5--rom--sync-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/ThatRetiredDude/ps5-rom-sync/pkgs/container/ps5-rom-sync)
-[![License: MIT](https://img.shields.io/github/license/ThatRetiredDude/ps5-rom-sync?style=for-the-badge&color=yellow)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/ThatRetiredDude/ps5-rom-sync?style=for-the-badge&logo=github&color=gold)](https://github.com/ThatRetiredDude/ps5-rom-sync/stargazers)
 
 ![PS5](https://img.shields.io/badge/PS5-jailbroken-003791?style=flat-square&logo=playstation&logoColor=white)
@@ -272,7 +272,7 @@ CONFIG_DIR=./config LIBRARY_ROOT=/path/to/roms python -m app.main
 
 ## 📜 License
 
-[MIT](LICENSE). Bring your own legally dumped games. 🙏
+[MITNC-1.0 (MIT + No Claude, Revocable Edition)](LICENSE). Bring your own legally dumped games. 🙏
 
 <div align="center">
 <sub>Not affiliated with Sony, RetroArch, or the Porpoise project.</sub>
